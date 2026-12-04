@@ -5,7 +5,12 @@
 @layer base {
   * { box-sizing: border-box; }
   body {
-    @apply bg-gray-950 text-white antialiased;
+    @apply bg-[#F4F0E6] text-[#1F2923] antialiased;
+  }
+
+  ::selection {
+    background: #B7CDB7;
+    color: #183426;
   }
 }
 
@@ -14,12 +19,29 @@
     @apply bg-brand-600 hover:bg-brand-800 text-white font-medium px-5 py-2.5 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
   }
   .btn-ghost {
-    @apply bg-white/5 hover:bg-white/10 text-white font-medium px-5 py-2.5 rounded-lg transition-colors border border-white/10;
+    @apply bg-white/80 hover:bg-white text-[#1F2923] font-medium px-5 py-2.5 rounded-lg transition-colors border border-[#1F2923]/10;
   }
   .input {
-    @apply w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2.5 text-white placeholder:text-white/30 focus:outline-none focus:ring-2 focus:ring-brand-600 transition;
+    @apply w-full bg-white/85 border border-[#1F2923]/10 rounded-lg px-4 py-2.5 text-[#1F2923] placeholder:text-[#1F2923]/35 focus:outline-none focus:ring-2 focus:ring-brand-600 transition;
   }
   .card {
-    @apply bg-white/5 border border-white/10 rounded-xl p-5;
+    @apply bg-white/80 border border-[#1F2923]/10 rounded-xl p-5 shadow-sm;
   }
 }
+
+/* Warm academic theme overrides for existing utility classes. */
+.bg-gray-950 { background-color: #F4F0E6; }
+.bg-white\/5 { background-color: rgba(255, 255, 255, 0.72); }
+.bg-white\/10 { background-color: rgba(255, 255, 255, 0.82); }
+.border-white\/10 { border-color: rgba(31, 41, 35, 0.10); }
+.text-white { color: #1F2923; }
+.text-white\/70 { color: rgba(31, 41, 35, 0.70); }
+.text-white\/60 { color: rgba(31, 41, 35, 0.60); }
+.text-white\/50 { color: rgba(31, 41, 35, 0.50); }
+.text-white\/40 { color: rgba(31, 41, 35, 0.42); }
+.text-white\/30 { color: rgba(31, 41, 35, 0.32); }
+.text-white\/25 { color: rgba(31, 41, 35, 0.28); }
+.text-white\/20 { color: rgba(31, 41, 35, 0.22); }
+.hover\:text-white\/70:hover { color: rgba(31, 41, 35, 0.70); }
+.hover\:text-white\/60:hover { color: rgba(31, 41, 35, 0.60); }
+.hover\:text-white:hover { color: #183426; }
