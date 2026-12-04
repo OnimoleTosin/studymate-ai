@@ -19,7 +19,7 @@ export default function Home() {
             <Link href="/login" className="text-sm text-white/60 hover:text-white transition-colors">
               Log in
             </Link>
-            <Link href="/register" className="btn-primary text-sm py-2 px-4">
+            <Link href="/register" className="btn-primary text-sm py-2 px-5">
               Get started
             </Link>
           </div>
